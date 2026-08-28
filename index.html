@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Keep Connected</title>
+<meta name="description" content="Help, contact and common questions for Keep Connected.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --violet: #A855F7;
+    --indigo: #6366F1;
+    --azure:  #2563EB;
+    --ink:    #16161d;
+    --muted:  #5b5b6b;
+    --rule:   #e4e4ee;
+    --bg:     #ffffff;
+    --card:   #fafaff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink:   #ecebf5;
+      --muted: #a2a2b8;
+      --rule:  #2b2b3a;
+      --bg:    #121219;
+      --card:  #1a1a24;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  header {
+    background: linear-gradient(135deg, var(--violet), var(--indigo) 50%, var(--azure));
+    color: #fff;
+    padding: 56px 24px 48px;
+    text-align: center;
+  }
+  header img { width: 76px; height: 76px; border-radius: 17px; display: block; margin: 0 auto 18px; }
+  header h1 { margin: 0; font-size: 30px; letter-spacing: -0.02em; font-weight: 700; }
+  header p { margin: 10px auto 0; max-width: 32ch; opacity: .92; font-size: 17px; }
+  nav {
+    border-bottom: 1px solid var(--rule);
+    background: var(--card);
+    text-align: center;
+    padding: 14px 16px;
+  }
+  nav a {
+    color: var(--muted); text-decoration: none; font-size: 15px;
+    font-weight: 500; margin: 0 14px;
+  }
+  nav a:hover { color: var(--indigo); }
+  nav a[aria-current="page"] { color: var(--indigo); font-weight: 600; }
+  main { max-width: 44rem; margin: 0 auto; padding: 44px 24px 72px; }
+  main h1 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 4px; }
+  main h2 {
+    font-size: 20px; letter-spacing: -0.01em; margin: 40px 0 12px;
+    padding-top: 22px; border-top: 1px solid var(--rule);
+  }
+  main h2:first-of-type { border-top: 0; padding-top: 0; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 1.2em; }
+  li { margin: 8px 0; }
+  a { color: var(--azure); }
+  @media (prefers-color-scheme: dark) { a { color: #7ea6ff; } }
+  code {
+    background: var(--card); border: 1px solid var(--rule);
+    border-radius: 5px; padding: 1px 5px; font-size: .88em;
+  }
+  strong { font-weight: 650; }
+  .lede { color: var(--muted); font-size: 15px; margin-top: 0; }
+  .card {
+    background: var(--card); border: 1px solid var(--rule);
+    border-radius: 14px; padding: 22px 24px; margin: 26px 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .email {
+    display: inline-block; font-size: 19px; font-weight: 600;
+    text-decoration: none; margin-top: 4px;
+  }
+  footer {
+    border-top: 1px solid var(--rule); color: var(--muted);
+    font-size: 14px; text-align: center; padding: 28px 24px 44px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <h1>Keep Connected</h1>
+  <p>The app that annoys you into staying in touch with those who matter.</p>
+</header>
+<nav>
+  <a href="index.html" aria-current="page">Support</a>
+  <a href="privacy.html">Privacy</a>
+</nav>
+<main>
+<h1 id="support">Support</h1>
+<p>Keep Connected is made by one person. Email me and you will get a
+reply from a human, usually within a couple of days.</p>
+<div class="card">
+<p><strong>Get in touch</strong></p>
+<p><a class="email" href="mailto:shayaan.jagtap@gmail.com">shayaan.jagtap@gmail.com</a></p>
+<p>Bug reports, feature requests and complaints all welcome. There is also a
+<strong>Feedback</strong> tab inside the app that opens a pre-filled email for you.</p>
+</div>
+
+<h2 id="the-alarm-isnt-ringing">The alarm isn't ringing</h2>
+<p>Keep Connected rings through local notifications, so it needs
+notification permission. Check <strong>Settings → Keep Connected →
+Notifications</strong> and make sure notifications are allowed and
+<strong>Time Sensitive Notifications</strong> is on. Without Time
+Sensitive, iOS holds the alarm back while you are in a Focus mode.</p>
+<p>Two other things quiet the alarm on purpose:</p>
+<ul>
+<li><strong>Quiet hours.</strong> Nothing rings between 10pm and
+8am.</li>
+<li><strong>The tier.</strong> Only people set to <strong>Force</strong>
+ring until you resolve them. <strong>Poke</strong> sends a notification
+and leaves it at that.</li>
+</ul>
+<h2 id="someone-keeps-ringing-after-i-called-them">Someone keeps ringing
+after I called them</h2>
+<p>A catch-up only counts if it happens through a channel you have
+enabled for that person. Open the person and check <strong>How a
+catch-up counts</strong> - if you usually text someone but only calls
+are ticked, texting them will not clear them. You can also mark anyone
+as caught up by hand.</p>
+<h2 id="can-i-use-it-without-giving-access-to-my-contacts">Can I use it
+without giving access to my contacts?</h2>
+<p>Yes. The contacts permission only powers the suggestions on the add
+screen and fills in a phone number for you. Refuse it and everything
+still works - you type in names and numbers yourself. See the <a
+href="privacy.html">privacy policy</a> for what the app does and does
+not do with your address book.</p>
+<h2 id="where-is-my-data">Where is my data?</h2>
+<p>On your iPhone, and nowhere else. There is no account and no server.
+Deleting the app removes everything it has stored.</p>
+<p>Note that <strong>Offload App</strong> in iPhone Storage deliberately
+keeps your data so a reinstall picks up where you left off. Use
+<strong>Delete App</strong> if you want it gone.</p>
+<h2 id="requesting-a-feature-or-reporting-a-bug">Requesting a feature or
+reporting a bug</h2>
+<p>Email the address above. If you are reporting a bug, the most useful
+things to include are what you expected to happen, what happened
+instead, and your iOS version.</p>
+</main>
+<footer>
+  Keep Connected · <a href="mailto:shayaan.jagtap@gmail.com">shayaan.jagtap@gmail.com</a>
+</footer>
+</body>
+</html>
